@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevInfluxdata",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-influxdata"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-influxdata?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
