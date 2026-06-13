@@ -31,32 +31,32 @@ import { writeDescription } from './resources/write';
 import { defaultDescription } from './resources/default';
 
 export class Influxdata implements INodeType {
-	description: INodeTypeDescription = {
-		displayName: 'Influxdata',
-		name: 'N8nDevInfluxdata',
-		icon: { light: 'file:./influxdata.png', dark: 'file:./influxdata.dark.png' },
-		group: ['input'],
-		version: 1,
-		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Authentication',
-		defaults: { name: 'Influxdata' },
-		usableAsTool: true,
-		inputs: [NodeConnectionTypes.Main],
-		outputs: [NodeConnectionTypes.Main],
-		credentials: [
-			{
-				name: 'N8nDevInfluxdataApi',
-				required: true,
-			},
-		],
-		requestDefaults: {
-			baseURL: '={{\$credentials.url}}',
-			headers: {
-				Accept: 'application/json',
-				'Content-Type': 'application/json',
-			},
-		},
-		properties: [
+        description: INodeTypeDescription = {
+                displayName: 'Influxdata',
+                name: 'N8nDevInfluxdata',
+                icon: { light: 'file:./influxdata.png', dark: 'file:./influxdata.dark.png' },
+                group: ['input'],
+                version: 1,
+                subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
+                description: 'Authentication',
+                defaults: { name: 'Influxdata' },
+                usableAsTool: true,
+                inputs: [NodeConnectionTypes.Main],
+                outputs: [NodeConnectionTypes.Main],
+                credentials: [
+                        {
+                                name: 'N8nDevInfluxdataApi',
+                                required: true,
+                        },
+                ],
+                requestDefaults: {
+                        baseURL: '={{\$credentials.url}}',
+                        headers: {
+                                Accept: 'application/json',
+                                'Content-Type': 'application/json',
+                        },
+                },
+                properties: [
 		{
 			"displayName": "Resource",
 			"name": "resource",
@@ -246,6 +246,6 @@ export class Influxdata implements INodeType {
 		...variablesDescription,
 		...writeDescription,
 		...defaultDescription
-		],
-	};
+                ],
+        };
 }
